@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Git Gemacht",
+  "description": "GitHub-inspired habit execution and productivity tracker.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Git Gemacht"
+  },
+  "options_page": "options.html"
+}
